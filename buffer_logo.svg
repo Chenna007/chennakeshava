@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <path fill="#111111" d="M100 0L20 40l80 40 80-40z"/>
+  <path fill="#333333" d="M100 90L20 50l80 40 80-40z"/>
+  <path fill="#111111" d="M100 140L20 100l80 40 80-40z"/>
+    <!-- Stack effect -->
+  <path fill="#111111" d="M20 70l80 40 80-40v30l-80 40-80-40z"/>
+  <path fill="#111111" d="M20 120l80 40 80-40v30l-80 40-80-40z"/>
+</svg>
